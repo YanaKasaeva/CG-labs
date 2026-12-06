@@ -1,0 +1,12 @@
+.DS_Store
+**/build*/
+**/cmake-build*/
+**/shaders/*.spv
+**/imgui.ini
+**/.idea/
+**/.vscode/
+**/third_party/glfw/
+**/third_party/imgui/
+**/third_party/vk-bootstrap/
+**/third_party/VulkanMemoryAllocator/
+~$*
